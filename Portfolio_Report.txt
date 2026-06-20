@@ -1,0 +1,37 @@
+APEXPLANET DATA ANALYTICS INTERNSHIP
+CAPSTONE PORTFOLIO REPORT
+
+Total Orders : 1000
+Total Customers : 947
+Total Revenue : 139399439.65
+Average Order Value : 139399.44
+
+Top Categories
+Category
+Electronics    50778581.70
+Education      25031689.40
+Grocery        22231711.28
+Furniture      21521561.48
+Fashion        19835895.79
+Name: Total_Sales, dtype: float64
+
+Top Cities
+City
+Patna        19285966.89
+Kolkata      18884349.57
+Bengaluru    18773574.32
+Mumbai       18757050.17
+Hyderabad    17166766.87
+Delhi        16097079.00
+Pune         14513175.90
+Gaya         14380859.39
+Name: Total_Sales, dtype: float64
+
+Top Products
+Product
+Laptop    25443008.51
+Mobile    25335573.19
+Book      25031689.40
+Rice      22231711.28
+Chair     21521561.48
+Name: Total_Sales, dtype: float64
